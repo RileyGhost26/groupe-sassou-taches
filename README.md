@@ -1,5 +1,7 @@
-# groupe-sassou-taches# Application de suivi de tâches (`groupe-XX-taches`)
+# groupe-sassou-taches# 
+Application de suivi de tâches (`groupe-sassou-taches`)
 
+# description
 Application web légère développée en HTML, CSS et JavaScript permettant de gérer une liste de tâches directement dans le navigateur.
 
 ## Fonctionnalités
